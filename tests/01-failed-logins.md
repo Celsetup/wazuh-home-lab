@@ -52,7 +52,7 @@ Navigating to the Threat Hunting view on Wazuh, I added a filter `event.code is 
 ![filter](../screenshots/test1-filter-added.png)
 
 Wazuh showed 10 matching events.
-![Wazuh Events](../screenshots/test1-wazuh.events.png)
+![Wazuh Events](../screenshots/test1-wazuh-events.png)
 
 Expanding one event to note down several key details:
 | Field | Value |
