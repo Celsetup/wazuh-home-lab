@@ -87,3 +87,11 @@ Suggestion: The routine addition to Users is rated Medium, the same level as the
 3. Escalate if the activity is unexplained.
 4. With approval, disable the account and isolate the machine. Refrain from deleting the account altogether to preserve any evidence.
 5. Find out how administrator rights were obtained originally (e.g. via social engineering), and document the incident.
+
+## Cleanup
+To reset the lab, the `testuser` account has been deleted.
+```powershell
+net user testuser /delete
+```
+`testuser` account has been confirmed to be deleted (Event ID 4726):
+![cleanup](../screenshots/test2-cleanup.png)
